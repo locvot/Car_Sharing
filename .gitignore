@@ -1,0 +1,6 @@
+# Project exclude paths
+/.gradle/
+/build/
+/Car Sharing/task/build/
+/Car Sharing/task/out/
+/Car Sharing/task/out/production/classes/
